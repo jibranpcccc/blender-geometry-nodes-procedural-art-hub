@@ -1,5 +1,24 @@
 [
   {
+    "id": "blender-geometry-nodes-procedural-art-hub-reddit-6",
+    "title": "r/unity3d Real-Time Graphics Pipeline",
+    "platform": "Reddit",
+    "category": "Unity",
+    "memberCount": "520,000+ members",
+    "description": "Unity Universal Render Pipeline (URP), High Definition Render Pipeline (HDRP), and Shader Graph.",
+    "joinUrl": "https://www.reddit.com/r/unity3d/",
+    "tags": [
+      "unity3d",
+      "urp",
+      "hdrp",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "blender-geometry-nodes-procedural-art-hub-reddit-5",
     "title": "r/gamedev Technical Art & Shaders",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28"
   },
   {
@@ -93,24 +112,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
-  },
-  {
-    "id": "blender-geometry-nodes-procedural-art-hub-reddit-6",
-    "title": "r/unity3d Real-Time Graphics Pipeline",
-    "platform": "Reddit",
-    "category": "Unity",
-    "memberCount": "520,000+ members",
-    "description": "Unity Universal Render Pipeline (URP), High Definition Render Pipeline (HDRP), and Shader Graph.",
-    "joinUrl": "https://www.reddit.com/r/unity3d/",
-    "tags": [
-      "unity3d",
-      "urp",
-      "hdrp",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "blender-geometry-nodes-procedural-art-hub-reddit-7",
