@@ -1,5 +1,24 @@
 [
   {
+    "id": "blender-geometry-nodes-procedural-art-hub-discord-8",
+    "title": "Blender Official Community Discord",
+    "platform": "Discord",
+    "category": "Blender Discord",
+    "memberCount": "180,000+ members",
+    "description": "Active real-time help with Blender modeling, Python addon creation, material nodes, and rendering.",
+    "joinUrl": "https://discord.gg/blender",
+    "tags": [
+      "blender",
+      "discord",
+      "modeling",
+      "nodes"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "blender-geometry-nodes-procedural-art-hub-reddit-7",
     "title": "r/Houdini Procedural Generation & FX",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -131,24 +150,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-12-18"
-  },
-  {
-    "id": "blender-geometry-nodes-procedural-art-hub-discord-8",
-    "title": "Blender Official Community Discord",
-    "platform": "Discord",
-    "category": "Blender Discord",
-    "memberCount": "180,000+ members",
-    "description": "Active real-time help with Blender modeling, Python addon creation, material nodes, and rendering.",
-    "joinUrl": "https://discord.gg/blender",
-    "tags": [
-      "blender",
-      "discord",
-      "modeling",
-      "nodes"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "blender-geometry-nodes-procedural-art-hub-discord-9",
